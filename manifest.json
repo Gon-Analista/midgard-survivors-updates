@@ -5889,5 +5889,11 @@
         }
       ]
     }
-  ]
+  ],
+  "broadcast": {
+    "id": "1795988482",
+    "es": "Midgard Survivors 0.2.15 ya est\u00e1 disponible: reinicia el juego para actualizar. Gestor de builds, Paladin / Crusader renovados y adi\u00f3s a los congelamientos.",
+    "en": "Midgard Survivors 0.2.15 is out: restart the game to update. Build Manager, Paladin / Crusader rework and no more freezes.",
+    "pt": "Midgard Survivors 0.2.15 j\u00e1 est\u00e1 dispon\u00edvel: reinicie o jogo para atualizar. Gerenciador de builds, Paladin / Crusader renovados e fim dos travamentos."
+  }
 }
