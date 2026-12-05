@@ -5381,5 +5381,11 @@
         }
       ]
     }
-  ]
+  ],
+  "broadcast": {
+    "id": "1796439139",
+    "es": "\u00a1La 0.3.0 \u00abLa Cacer\u00eda Salvaje\u00bb ya sali\u00f3! Reinicia el juego para actualizar. Los rankings vuelven a estar abiertos.",
+    "en": "0.3.0 \"The Wild Hunt\" is out! Restart the game to update. Rankings are open again.",
+    "pt": "A 0.3.0 \"A Ca\u00e7ada Selvagem\" saiu! Reinicie o jogo para atualizar. Os rankings est\u00e3o abertos de novo."
+  }
 }
