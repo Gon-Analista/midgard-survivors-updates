@@ -32,36 +32,49 @@
     }
   },
   "android": {
-    "base": "0.2.11",
+    "base": "0.3.1",
     "page": "https://nearq.itch.io/midgard-survivors",
     "patch": {
-      "version": "0.3.1",
-      "file": "patches/android_patch_0.3.1.bin",
-      "size": 193541548,
-      "sha256": "66f07d1cd80490021e0cd195be662348d6d21e5be8a709b48213aff938dd4d65",
-      "parts": [
-        "patches/android_patch_0.3.1.bin.000",
-        "patches/android_patch_0.3.1.bin.001",
-        "patches/android_patch_0.3.1.bin.002"
-      ]
+      "version": "0.3.2",
+      "file": "patches/android_patch_0.3.2.bin",
+      "size": 16373532,
+      "sha256": "b3d910f1f28a9158a284d984a69fbd4bd9df4c9fa270733335eac9457f567024"
     },
     "legacy": {
-      "0.1.273": {
-        "version": "0.2.11",
-        "file": "patches/android_bridge_0.1.273_to_0.2.11.bin",
-        "size": 220672780,
-        "sha256": "05c8dc9c0dd60cda779e576aa9f95faa5a7bc737e173dc0cada553f2b1b9669b",
+      "0.2.11": {
+        "version": "0.3.1",
+        "file": "patches/android_patch_0.3.1.bin",
+        "size": 193541548,
+        "sha256": "66f07d1cd80490021e0cd195be662348d6d21e5be8a709b48213aff938dd4d65",
         "parts": [
-          "patches/android_bridge_0.1.273_to_0.2.11.bin.000",
-          "patches/android_bridge_0.1.273_to_0.2.11.bin.001",
-          "patches/android_bridge_0.1.273_to_0.2.11.bin.002"
+          "patches/android_patch_0.3.1.bin.000",
+          "patches/android_patch_0.3.1.bin.001",
+          "patches/android_patch_0.3.1.bin.002"
+        ]
+      },
+      "0.1.273": {
+        "version": "0.3.1",
+        "file": "patches/android_bridge_0.1.273_to_0.3.1.bin",
+        "size": 394036412,
+        "sha256": "74ec39afc428a0bf9a044551112d604ced373341b7c697d108e357a138c36111",
+        "parts": [
+          "patches/android_bridge_0.1.273_to_0.3.1.bin.000",
+          "patches/android_bridge_0.1.273_to_0.3.1.bin.001",
+          "patches/android_bridge_0.1.273_to_0.3.1.bin.002",
+          "patches/android_bridge_0.1.273_to_0.3.1.bin.003",
+          "patches/android_bridge_0.1.273_to_0.3.1.bin.004"
         ]
       },
       "0.2.4": {
-        "version": "0.2.11",
-        "file": "patches/android_bridge_0.2.4_to_0.2.11.bin",
-        "size": 72062284,
-        "sha256": "f8f6039bbe7d007248b7369ec174f48fe41f3a67befb42f930793810b119393b"
+        "version": "0.3.1",
+        "file": "patches/android_bridge_0.2.4_to_0.3.1.bin",
+        "size": 250466380,
+        "sha256": "094ae7b38b864d6ccdae55490f225fdf82d1c77e18d87c6a8cb6a44b97e42a28",
+        "parts": [
+          "patches/android_bridge_0.2.4_to_0.3.1.bin.000",
+          "patches/android_bridge_0.2.4_to_0.3.1.bin.001",
+          "patches/android_bridge_0.2.4_to_0.3.1.bin.002"
+        ]
       }
     }
   },
