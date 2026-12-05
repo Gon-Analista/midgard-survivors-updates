@@ -79,42 +79,60 @@
     }
   },
   "mac": {
-    "base": "0.2.11",
+    "base": "0.3.1",
     "page": "https://nearq.itch.io/midgard-survivors",
     "patch": {
-      "version": "0.3.1",
-      "file": "patches/mac_patch_0.3.1.bin",
-      "size": 192169356,
-      "sha256": "1665ac32a8fcfd4c536580d0e913e8c27263d1b6dcd0d06c1c588eb1124a3a02",
-      "parts": [
-        "patches/mac_patch_0.3.1.bin.000",
-        "patches/mac_patch_0.3.1.bin.001",
-        "patches/mac_patch_0.3.1.bin.002"
-      ]
+      "version": "0.3.2",
+      "file": "patches/mac_patch_0.3.2.bin",
+      "size": 16373532,
+      "sha256": "fb86d99b5ebb0607bd4c018bf6737ba3d10fcaf526174ee285a644d7d4e3799d"
     },
     "legacy": {
-      "0.1.279": {
-        "version": "0.2.11",
-        "file": "patches/mac_bridge_0.1.279_to_0.2.11.bin",
-        "size": 220863212,
-        "sha256": "405bb3d5dd129d7694c35e170822d35a23d07a5f9d8b02a169290abaf12b60c4",
+      "0.2.11": {
+        "version": "0.3.1",
+        "file": "patches/mac_patch_0.3.1.bin",
+        "size": 192169356,
+        "sha256": "1665ac32a8fcfd4c536580d0e913e8c27263d1b6dcd0d06c1c588eb1124a3a02",
         "parts": [
-          "patches/mac_bridge_0.1.279_to_0.2.11.bin.000",
-          "patches/mac_bridge_0.1.279_to_0.2.11.bin.001",
-          "patches/mac_bridge_0.1.279_to_0.2.11.bin.002"
+          "patches/mac_patch_0.3.1.bin.000",
+          "patches/mac_patch_0.3.1.bin.001",
+          "patches/mac_patch_0.3.1.bin.002"
+        ]
+      },
+      "0.1.279": {
+        "version": "0.3.1",
+        "file": "patches/mac_bridge_0.1.279_to_0.3.1.bin",
+        "size": 392869292,
+        "sha256": "a68e89897b89a26616eed4b2160f0399a6bafc8fef2e944b914b52d5a524ef9a",
+        "parts": [
+          "patches/mac_bridge_0.1.279_to_0.3.1.bin.000",
+          "patches/mac_bridge_0.1.279_to_0.3.1.bin.001",
+          "patches/mac_bridge_0.1.279_to_0.3.1.bin.002",
+          "patches/mac_bridge_0.1.279_to_0.3.1.bin.003",
+          "patches/mac_bridge_0.1.279_to_0.3.1.bin.004"
         ]
       },
       "0.2.0": {
-        "version": "0.2.11",
-        "file": "patches/mac_bridge_0.2.0_to_0.2.11.bin",
-        "size": 72885084,
-        "sha256": "8e0d4b64af0abafc2525d15642ec871078ad9f13db56efff9175011363629e9f"
+        "version": "0.3.1",
+        "file": "patches/mac_bridge_0.2.0_to_0.3.1.bin",
+        "size": 249629020,
+        "sha256": "1165e112c47edfe0b753357ad21fa8c135aa8be3108089fcd9a1211b47ce6ac5",
+        "parts": [
+          "patches/mac_bridge_0.2.0_to_0.3.1.bin.000",
+          "patches/mac_bridge_0.2.0_to_0.3.1.bin.001",
+          "patches/mac_bridge_0.2.0_to_0.3.1.bin.002"
+        ]
       },
       "0.2.4": {
-        "version": "0.2.11",
-        "file": "patches/mac_bridge_0.2.4_to_0.2.11.bin",
-        "size": 72384236,
-        "sha256": "b0e3625b83a69e98ac570e7b8d2cdd05945639bf3099a15c54f773ac166c6a2e"
+        "version": "0.3.1",
+        "file": "patches/mac_bridge_0.2.4_to_0.3.1.bin",
+        "size": 249416092,
+        "sha256": "8a3cf583dd7f20a8a7bee674ad107768b0508487f1e07666efd6eb33dc99e44e",
+        "parts": [
+          "patches/mac_bridge_0.2.4_to_0.3.1.bin.000",
+          "patches/mac_bridge_0.2.4_to_0.3.1.bin.001",
+          "patches/mac_bridge_0.2.4_to_0.3.1.bin.002"
+        ]
       }
     }
   },
