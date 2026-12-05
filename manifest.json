@@ -125,14 +125,14 @@
     "base": "0.2.11",
     "page": "https://nearq.itch.io/midgard-survivors",
     "patch": {
-      "version": "0.3.0",
-      "file": "patches/mac_patch_0.3.0.bin",
-      "size": 191610348,
-      "sha256": "e71bd45bfc2e496afee9b357a99315b0ccd03e7b45ff265dc9a1655509da20f9",
+      "version": "0.3.1",
+      "file": "patches/mac_patch_0.3.1.bin",
+      "size": 192169356,
+      "sha256": "1665ac32a8fcfd4c536580d0e913e8c27263d1b6dcd0d06c1c588eb1124a3a02",
       "parts": [
-        "patches/mac_patch_0.3.0.bin.000",
-        "patches/mac_patch_0.3.0.bin.001",
-        "patches/mac_patch_0.3.0.bin.002"
+        "patches/mac_patch_0.3.1.bin.000",
+        "patches/mac_patch_0.3.1.bin.001",
+        "patches/mac_patch_0.3.1.bin.002"
       ]
     },
     "legacy": {
