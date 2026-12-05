@@ -29,6 +29,19 @@
         "patches/bridge_0.2.0_to_0.3.1.bin.001",
         "patches/bridge_0.2.0_to_0.3.1.bin.002"
       ]
+    },
+    "0.1.273": {
+      "version": "0.3.1",
+      "file": "patches/bridge_0.1.273_to_0.3.1.bin",
+      "size": 401804540,
+      "sha256": "b53566b98ef23f91735d7022aca61c377220741df0e1ec8cb5098b2b7f933246",
+      "parts": [
+        "patches/bridge_0.1.273_to_0.3.1.bin.000",
+        "patches/bridge_0.1.273_to_0.3.1.bin.001",
+        "patches/bridge_0.1.273_to_0.3.1.bin.002",
+        "patches/bridge_0.1.273_to_0.3.1.bin.003",
+        "patches/bridge_0.1.273_to_0.3.1.bin.004"
+      ]
     }
   },
   "android": {
