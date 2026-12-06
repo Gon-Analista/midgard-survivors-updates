@@ -5384,5 +5384,17 @@
         }
       ]
     }
-  ]
+  ],
+  "broadcast": {
+    "id": "1796534730",
+    "es": "Actualizaci\u00f3n 0.3.3: Warmth of the Moon para el Star Gladiator, Platinum Altar para el Rebellion, Clown / Gypsy m\u00e1s fuertes, Horda con menos vida y muchas correcciones. Reinicia el juego para actualizar.",
+    "en": "Update 0.3.3 is out: Warmth of the Moon for the Star Gladiator, Platinum Altar for the Rebellion, stronger Clown / Gypsy, less Horde HP and many fixes. Restart the game to update.",
+    "pt": "Atualiza\u00e7\u00e3o 0.3.3: Warmth of the Moon para o Star Gladiator, Platinum Altar para o Rebellion, Clown / Gypsy mais fortes, Horda com menos vida e muitas corre\u00e7\u00f5es. Reinicie o jogo para atualizar.",
+    "ru": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435 0.3.3: Warmth of the Moon \u0434\u043b\u044f Star Gladiator, Platinum Altar \u0434\u043b\u044f Rebellion, \u0443\u0441\u0438\u043b\u0435\u043d\u043d\u044b\u0435 Clown / Gypsy, \u043c\u0435\u043d\u044c\u0448\u0435 \u0437\u0434\u043e\u0440\u043e\u0432\u044c\u044f \u0432 \u041e\u0440\u0434\u0435 \u0438 \u043c\u043d\u043e\u0433\u043e \u0438\u0441\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0439. \u041f\u0435\u0440\u0435\u0437\u0430\u043f\u0443\u0441\u0442\u0438\u0442\u0435 \u0438\u0433\u0440\u0443 \u0434\u043b\u044f \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f.",
+    "de": "Update 0.3.3 ist da: Warmth of the Moon f\u00fcr den Star Gladiator, Platinum Altar f\u00fcr den Rebellion, st\u00e4rkere Clown / Gypsy, weniger LP in der Horde und viele Korrekturen. Starte das Spiel neu, um zu aktualisieren.",
+    "zh": "0.3.3 \u66f4\u65b0\uff1aStar Gladiator \u65b0\u589e Warmth of the Moon\u3001Rebellion \u65b0\u589e Platinum Altar\u3001Clown / Gypsy \u52a0\u5f37\u3001\u90e8\u843d\u6a21\u5f0f\u602a\u7269\u8840\u91cf\u964d\u4f4e\uff0c\u4ee5\u53ca\u5927\u91cf\u4fee\u6b63\u3002\u91cd\u65b0\u555f\u52d5\u904a\u6232\u5373\u53ef\u66f4\u65b0\u3002",
+    "fr": "Mise \u00e0 jour 0.3.3 : Warmth of the Moon pour le Star Gladiator, Platinum Altar pour le Rebellion, Clown / Gypsy plus forts, moins de PV dans la Horde et de nombreuses corrections. Relancez le jeu pour mettre \u00e0 jour.",
+    "th": "\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15 0.3.3: Warmth of the Moon \u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a Star Gladiator, Platinum Altar \u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a Rebellion, Clown / Gypsy \u0e41\u0e02\u0e47\u0e07\u0e41\u0e01\u0e23\u0e48\u0e07\u0e02\u0e36\u0e49\u0e19, \u0e21\u0e2d\u0e19\u0e2a\u0e40\u0e15\u0e2d\u0e23\u0e4c\u0e43\u0e19\u0e42\u0e2b\u0e21\u0e14\u0e1d\u0e39\u0e07\u0e40\u0e25\u0e37\u0e2d\u0e14\u0e19\u0e49\u0e2d\u0e22\u0e25\u0e07 \u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e41\u0e01\u0e49\u0e44\u0e02\u0e2d\u0e35\u0e01\u0e21\u0e32\u0e01\u0e21\u0e32\u0e22 \u0e23\u0e35\u0e2a\u0e15\u0e32\u0e23\u0e4c\u0e17\u0e40\u0e01\u0e21\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15",
+    "ja": "\u30a2\u30c3\u30d7\u30c7\u30fc\u30c80.3.3\u914d\u4fe1\uff1aStar Gladiator\u306bWarmth of the Moon\u3001Rebellion\u306bPlatinum Altar\u3001Clown / Gypsy\u5f37\u5316\u3001\u30db\u30fc\u30c9\u306e\u6575HP\u6e1b\u5c11\u3001\u305d\u306e\u4ed6\u591a\u6570\u306e\u4fee\u6b63\u3002\u30b2\u30fc\u30e0\u3092\u518d\u8d77\u52d5\u3057\u3066\u66f4\u65b0\u3057\u3066\u304f\u3060\u3055\u3044\u3002"
+  }
 }
