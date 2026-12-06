@@ -222,15 +222,15 @@
       "date": "2026-12-06",
       "items": [
         {
-          "es": "Los % de atributos cuentan como m\u00e1ximo +60%; quien pasaba el tope recibe de 700 a 3.000 Star Crumbs.",
-          "en": "Attribute % now count at most +60%; accounts that were over the cap get 700 to 3,000 Star Crumbs.",
-          "pt": "Os % de atributos contam no m\u00e1ximo +60%; quem passava do limite recebe de 700 a 3.000 Fragmentos de Estrela.",
-          "ru": "% \u0445\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0441\u0442\u0438\u043a \u0442\u0435\u043f\u0435\u0440\u044c \u0441\u0447\u0438\u0442\u0430\u044e\u0442\u0441\u044f \u043c\u0430\u043a\u0441\u0438\u043c\u0443\u043c \u0434\u043e +60%; \u0430\u043a\u043a\u0430\u0443\u043d\u0442\u044b \u0432\u044b\u0448\u0435 \u043f\u0440\u0435\u0434\u0435\u043b\u0430 \u043f\u043e\u043b\u0443\u0447\u0430\u044e\u0442 700-3 000 Star Crumb.",
-          "de": "Attribut-% z\u00e4hlen h\u00f6chstens +60%; Konten \u00fcber der Grenze bekommen 700 bis 3.000 Star Crumbs.",
-          "zh": "\u5c6c\u6027 % \u6700\u591a\u53ea\u8a08\u7b97 +60%\uff1b\u8d85\u904e\u4e0a\u9650\u7684\u5e33\u865f\u53ef\u7372\u5f97 700 \u5230 3,000 \u500b\u661f\u661f\u7684\u89d2\u3002",
-          "fr": "Les % d'attributs comptent au plus +60% ; les comptes au-dessus re\u00e7oivent de 700 \u00e0 3 000 Star Crumbs.",
-          "th": "% \u0e04\u0e48\u0e32\u0e2a\u0e16\u0e32\u0e19\u0e30\u0e19\u0e31\u0e1a\u0e44\u0e14\u0e49\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14 +60% \u0e1a\u0e31\u0e0d\u0e0a\u0e35\u0e17\u0e35\u0e48\u0e40\u0e01\u0e34\u0e19\u0e40\u0e1e\u0e14\u0e32\u0e19\u0e44\u0e14\u0e49\u0e23\u0e31\u0e1a Star Crumb 700 \u0e16\u0e36\u0e07 3,000 \u0e0a\u0e34\u0e49\u0e19",
-          "ja": "\u80fd\u529b\u5024\u306e % \u306f\u6700\u5927+60%\u307e\u3067\u8a08\u7b97\u3002\u4e0a\u9650\u3092\u8d85\u3048\u3066\u3044\u305f\u30a2\u30ab\u30a6\u30f3\u30c8\u306b\u306f\u661f\u306e\u304b\u3051\u3089\u3092700\u304b\u30893,000\u500b\u3002",
+          "es": "Portales del MVP y de la Torre m\u00e1s f\u00e1ciles de tomar, y la interfaz se puede achicar al 70% o al 60%.",
+          "en": "MVP and Tower portals are easier to take, and the interface can now shrink to 70% or 60%.",
+          "pt": "Portais do MVP e da Torre mais f\u00e1ceis de usar, e a interface agora pode ficar em 70% ou 60%.",
+          "ru": "\u0412 \u043f\u043e\u0440\u0442\u0430\u043b\u044b MVP \u0438 \u0411\u0430\u0448\u043d\u0438 \u043f\u0440\u043e\u0449\u0435 \u0432\u043e\u0439\u0442\u0438, \u0430 \u0438\u043d\u0442\u0435\u0440\u0444\u0435\u0439\u0441 \u0442\u0435\u043f\u0435\u0440\u044c \u043c\u043e\u0436\u043d\u043e \u0443\u043c\u0435\u043d\u044c\u0448\u0438\u0442\u044c \u0434\u043e 70% \u0438\u043b\u0438 60%.",
+          "de": "MVP- und Turmportale sind leichter zu nehmen, und die Oberfl\u00e4che l\u00e4sst sich auf 70 % oder 60 % verkleinern.",
+          "zh": "MVP \u8207\u5854\u7684\u50b3\u9001\u9580\u66f4\u5bb9\u6613\u9032\u5165\uff0c\u4ecb\u9762\u73fe\u5728\u53ef\u7e2e\u5c0f\u5230 70% \u6216 60%\u3002",
+          "fr": "Les portails des MVP et de la Tour sont plus faciles \u00e0 prendre, et l'interface peut descendre \u00e0 70 % ou 60 %.",
+          "th": "\u0e1e\u0e2d\u0e23\u0e4c\u0e17\u0e31\u0e25 MVP \u0e41\u0e25\u0e30\u0e2b\u0e2d\u0e04\u0e2d\u0e22\u0e40\u0e02\u0e49\u0e32\u0e07\u0e48\u0e32\u0e22\u0e02\u0e36\u0e49\u0e19 \u0e41\u0e25\u0e30\u0e22\u0e48\u0e2d\u0e2d\u0e34\u0e19\u0e40\u0e17\u0e2d\u0e23\u0e4c\u0e40\u0e1f\u0e0b\u0e40\u0e2b\u0e25\u0e37\u0e2d 70% \u0e2b\u0e23\u0e37\u0e2d 60% \u0e44\u0e14\u0e49\u0e41\u0e25\u0e49\u0e27",
+          "ja": "MVP\u3068\u5854\u306e\u30dd\u30fc\u30bf\u30eb\u306b\u5165\u308a\u3084\u3059\u304f\u306a\u308a\u3001UI\u309270%\u308460%\u306b\u7e2e\u5c0f\u3067\u304d\u308b\u3088\u3046\u306b\u306a\u3063\u305f\u3002",
           "t": "up",
           "s": "top"
         },
@@ -5214,5 +5214,17 @@
         }
       ]
     }
-  ]
+  ],
+  "broadcast": {
+    "es": "\u00a1Ya sali\u00f3 la versi\u00f3n 0.3.4! Reinicia el juego para actualizar. Novedades en midgardsurvivors.com/news",
+    "en": "Version 0.3.4 is out! Restart the game to update. What's new at midgardsurvivors.com/news",
+    "pt": "A vers\u00e3o 0.3.4 saiu! Reinicie o jogo para atualizar. Novidades em midgardsurvivors.com/news",
+    "ru": "\u0412\u044b\u0448\u043b\u0430 \u0432\u0435\u0440\u0441\u0438\u044f 0.3.4! \u041f\u0435\u0440\u0435\u0437\u0430\u043f\u0443\u0441\u0442\u0438\u0442\u0435 \u0438\u0433\u0440\u0443, \u0447\u0442\u043e\u0431\u044b \u043e\u0431\u043d\u043e\u0432\u0438\u0442\u044c\u0441\u044f. \u0427\u0442\u043e \u043d\u043e\u0432\u043e\u0433\u043e: midgardsurvivors.com/news",
+    "de": "Version 0.3.4 ist da! Starte das Spiel neu, um zu aktualisieren. Neues auf midgardsurvivors.com/news",
+    "zh": "0.3.4 \u7248\u5df2\u63a8\u51fa\uff01\u91cd\u65b0\u555f\u52d5\u904a\u6232\u5373\u53ef\u66f4\u65b0\u3002\u66f4\u65b0\u5167\u5bb9\uff1amidgardsurvivors.com/news",
+    "fr": "La version 0.3.4 est sortie ! Relance le jeu pour mettre \u00e0 jour. Nouveaut\u00e9s sur midgardsurvivors.com/news",
+    "th": "\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e0a\u0e31\u0e19 0.3.4 \u0e21\u0e32\u0e41\u0e25\u0e49\u0e27! \u0e23\u0e35\u0e2a\u0e15\u0e32\u0e23\u0e4c\u0e17\u0e40\u0e01\u0e21\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15 \u0e14\u0e39\u0e02\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48\u0e17\u0e35\u0e48 midgardsurvivors.com/news",
+    "ja": "\u30d0\u30fc\u30b8\u30e7\u30f30.3.4\u304c\u516c\u958b\u3055\u308c\u307e\u3057\u305f\uff01\u30b2\u30fc\u30e0\u3092\u518d\u8d77\u52d5\u3057\u3066\u66f4\u65b0\u3057\u3066\u304f\u3060\u3055\u3044\u3002\u8a73\u7d30\u306f midgardsurvivors.com/news",
+    "id": "1796593537"
+  }
 }
