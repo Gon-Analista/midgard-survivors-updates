@@ -48,10 +48,10 @@
     "base": "0.3.1",
     "page": "https://nearq.itch.io/midgard-survivors",
     "patch": {
-      "version": "0.3.6.1",
-      "file": "patches/android_patch_0.3.6.1.bin",
-      "size": 22334348,
-      "sha256": "a1bcdd197e4b2512b0ab0ded87542a615ff62905eb1f10b994cc20fba9f062fe"
+      "version": "0.3.7",
+      "file": "patches/android_patch_0.3.7.bin",
+      "size": 56512012,
+      "sha256": "674b168fb340e8e3b4793f79a3e1912455bf5fd6c1605bfe6101efec31f56f1a"
     },
     "legacy": {
       "0.2.11": {
