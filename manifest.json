@@ -51,7 +51,7 @@
       "version": "0.3.7",
       "file": "patches/android_patch_0.3.7.bin",
       "size": 56512012,
-      "sha256": "674b168fb340e8e3b4793f79a3e1912455bf5fd6c1605bfe6101efec31f56f1a"
+      "sha256": "7018f4268cf63289f2705c2ffebcfc82571d7cf86ab62bd8e0404dddee6bd815"
     },
     "legacy": {
       "0.2.11": {
