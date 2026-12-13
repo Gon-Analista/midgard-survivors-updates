@@ -49,7 +49,7 @@
     "page": "https://nearq.itch.io/midgard-survivors",
     "patch": {
       "version": "0.3.7",
-      "file": "patches/android_patch_0.3.7.bin",
+      "file": "patches/android_patch_0.3.7r.bin",
       "size": 56512012,
       "sha256": "7018f4268cf63289f2705c2ffebcfc82571d7cf86ab62bd8e0404dddee6bd815"
     },
@@ -96,7 +96,7 @@
     "page": "https://nearq.itch.io/midgard-survivors",
     "patch": {
       "version": "0.3.7",
-      "file": "patches/mac_patch_0.3.7.bin",
+      "file": "patches/mac_patch_0.3.7r.bin",
       "size": 55445500,
       "sha256": "1436f75306c8618b1d9bc3b05ec4bef03afcbd8942a4f7bfb5493096f38ca0a5"
     },
