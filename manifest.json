@@ -2,14 +2,10 @@
   "base": "0.3.1",
   "page": "https://nearq.itch.io/midgard-survivors",
   "patch": {
-    "version": "0.3.7.4",
-    "file": "patches/patch_0.3.7.4.bin",
-    "size": 163807020,
-    "sha256": "1f5bb5fce379c19385d343be4063ef9d29cf30f214682115b06e1f4523d3bba5",
-    "parts": [
-      "patches/patch_0.3.7.4.bin.000",
-      "patches/patch_0.3.7.4.bin.001"
-    ]
+    "version": "0.3.7.5",
+    "file": "patches/patch_0.3.7.5.bin",
+    "size": 64366524,
+    "sha256": "afe9e522b6d84f3d2d889b8aca6c2d05d290da6ed00f2d4bf18c263c148d0b6f"
   },
   "legacy": {
     "0.2.11": {
@@ -160,7 +156,7 @@
   },
   "notes": [
     {
-      "version": "0.3.7.4",
+      "version": "0.3.7.5",
       "sections": [
         {
           "id": "top",
